@@ -8,6 +8,13 @@
     <link>https://opendatasicilia.github.io/RSSdisegniLeggeAssembleaRegionaleSiciliana/delibereLeggi_feed.xml</link>
     <atom:link rel="self" href="https://opendatasicilia.github.io/RSSdisegniLeggeAssembleaRegionaleSiciliana/delibereLeggi_feed.xml" type="application/rss+xml"/>
     <item>
+      <title>450</title>
+      <description>Rettifica deliberazione della Giunta regionale 2 dicembre 2026, n. 444: “Ritiro deliberazione della Giunta regionale 8 ottobre 2026, n. 345 e contestuale approvazione del Piano Integrato di Attività e Organizzazione (PIAO) della Regione Siciliana 2026-2028” - Sostituzione della Sottosezione 3.3.4 “Piano triennale dei fabbisogni di personale del Comando del Corpo Forestale</description>
+      <link>https://www2.regione.sicilia.it/deliberegiunta/file/giunta/allegati/N.450_16.12.2026.pdf</link>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www2.regione.sicilia.it/deliberegiunta/file/giunta/allegati/N.450_16.12.2026.pdf</guid>
+    </item>
+    <item>
       <title>449</title>
       <description>Gestione Sanitaria Accentrata (GSA) - Bilancio di esercizio - Anno 2024 - Approvazione</description>
       <link>https://www2.regione.sicilia.it/deliberegiunta/file/giunta/allegati/N.449_09.12.2026.pdf</link>
@@ -209,13 +216,6 @@
       <link>https://www2.regione.sicilia.it/deliberegiunta/file/giunta/allegati/N.421_20.11.2026.pdf</link>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://www2.regione.sicilia.it/deliberegiunta/file/giunta/allegati/N.421_20.11.2026.pdf</guid>
-    </item>
-    <item>
-      <title>420</title>
-      <description>Azienda sanitaria provinciale (ASP) di Enna - Esclusione del bene immobile, denominato “Ex albergo posto di ristoro” sito nel comune di Aidone (EN), attribuito all’ASP di Enna con decreto del Presidente della Regione 7 febbraio 2011, n. 25/Ser. 4-S.G. - Autorizzazione</description>
-      <link>https://www2.regione.sicilia.it/deliberegiunta/file/giunta/allegati/N.420_20.11.2026.pdf</link>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://www2.regione.sicilia.it/deliberegiunta/file/giunta/allegati/N.420_20.11.2026.pdf</guid>
     </item>
   </channel>
 </rss>
